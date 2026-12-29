@@ -2,5 +2,6 @@
   <Project Path="Homework-1/Homework-1.csproj" Id="f266616a-d1a2-4396-ab1a-2901bd1ddcb1" />
   <Project Path="Homework-2/Homework-2.csproj" Id="2e66e26b-0fa5-4fa2-9a06-13b9b4138ad9" />
   <Project Path="Homework-3/Homework-3.csproj" Id="a83faa45-79c6-4fdf-87a1-25053812e72f" />
+  <Project Path="Homework-6/Homework-6.csproj" Id="a7ac0af5-0912-41d8-a31a-b3dc207218fd" />
   <Project Path="Lesson1/Lesson1.csproj" />
 </Solution>
